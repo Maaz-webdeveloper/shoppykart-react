@@ -1,0 +1,23 @@
+import React from 'react'
+import 'bootstrap/dist/css/bootstrap.min.css'
+import ClockHeading from './Components/ClockHeading'
+import Clockslogan from './Components/Clockslogan'
+import CurrentTime from './Components/CurrentTime'
+
+function App() {
+  let fooditems = ['DAl', 'roti', 'chawal', 'vegetable', 'fruit'];
+  return (
+    <center>
+      <ClockHeading/>
+      <Clockslogan/>
+      <CurrentTime/><br />
+      <h1>Healthy food</h1>
+      <ul className="list-group">
+        {fooditems.map(item =>)}
+  <li className="list-group-item">DAl</li>
+</ul>
+    </center>
+  )
+}
+
+export default App

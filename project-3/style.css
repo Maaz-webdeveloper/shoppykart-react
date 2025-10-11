@@ -1,0 +1,239 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+}
+#nav{
+    height: 100px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 45px 60px;
+}
+#nav-part1{
+    display: flex;
+    justify-content: space-between;
+    width: 40%;
+}
+#nav-part2{
+    display: flex;
+    justify-content: space-between;
+    width: 35%;
+}
+#nav h3 {
+    font-size: 25px;
+    font-weight: 600;
+}
+#nav h2 {
+    font-size: 25px;
+    font-weight: 600;
+}
+#nav h4 {
+    font-size: 25px;
+    font-weight: 600;
+}
+#content{
+    margin-top: 60px;
+    padding: 40px 65px;
+}
+#content h3{
+   font-size: 40px;
+   font-weight: 600;
+}
+#content h1{
+    margin-top: 43px;
+    font-size: 140px;
+    line-height: 145px;
+    font-weight: 500;
+    letter-spacing: -7px;
+    word-spacing: 9px;
+}
+#case{
+    padding: 40px 65px;
+    margin-top: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#case h4{
+    font-size: 26px;
+    font-weight: 600;
+}
+#case h5{
+    font-size: 26px;
+    font-weight: 600;
+}
+#right{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+#line{
+    height: 2px;
+    background-color: black;
+    width: 160px;
+}
+#projects{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 65px;
+    gap: 70px  ;
+}
+.elem{
+    width: 50%;
+}
+.elem-img{
+    height: 670px;
+    width: 100%;
+   border-radius: 30px;
+   background-size: cover;
+   background-position: center;
+}
+#img1{
+    background-image: url(https://pagedone.io/asset/uploads/1707480017.png);
+}
+#img2{
+    background-image: url(https://cdn.dribbble.com/userupload/44586679/file/8b2e1c9264f826492a77ae29fb187c86.png?resize=1504x1128&vertical=center);
+}
+.bottom{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 0px;
+}
+.bottom i{
+    padding: 14px 30px;
+    font-size: 20px;
+    border: 2px solid black;
+    border-radius: 50px;
+    font-weight: 800;
+}
+.bottom i:hover{
+    background-color: black;
+    color: white;
+}
+.bottom h2{
+    font-size: 40px;
+    font-weight: 500;
+    margin-bottom: 10px;
+
+}
+.bottom h4{
+    font-size: 20px;
+    color: rgb(111, 109, 109);
+    font-weight: 500;
+}
+
+/* Responsive styles */
+@media (max-width: 1200px) {
+    #content h1 {
+        font-size: 80px;
+        line-height: 90px;
+    }
+    .elem-img {
+        height: 400px;
+    }
+}
+
+@media (max-width: 900px) {
+    #nav {
+        flex-direction: column;
+        height: auto;
+        padding: 30px 20px;
+        gap: 20px;
+    }
+    #nav-part1, #nav-part2 {
+        width: 100%;
+        justify-content: flex-start;
+        gap: 20px;
+    }
+    #content {
+        padding: 30px 20px;
+    }
+    #content h1 {
+        font-size: 50px;
+        line-height: 60px;
+        letter-spacing: -2px;
+        word-spacing: 3px;
+    }
+    #content h3 {
+        font-size: 28px;
+    }
+    #case {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 30px 20px;
+        margin-top: 80px;
+        gap: 20px;
+    }
+    #right {
+        gap: 20px;
+    }
+    #line {
+        width: 100px;
+    }
+    #projects {
+        flex-direction: column;
+        gap: 40px;
+        padding: 30px 20px;
+    }
+    .elem {
+        width: 100%;
+    }
+    .elem-img {
+        height: 250px;
+    }
+    .bottom h2 {
+        font-size: 28px;
+    }
+    .bottom h4 {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 600px) {
+    #nav h2, #nav h3, #nav h4 {
+        font-size: 18px;
+    }
+    #content h1 {
+        font-size: 32px;
+        line-height: 38px;
+    }
+    #content h3 {
+        font-size: 18px;
+    }
+    #case h4, #case h5 {
+        font-size: 18px;
+    }
+    .elem-img {
+        height: 150px;
+        border-radius: 16px;
+    }
+    .bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px 0px;
+        gap: 10px;
+    }
+    .bottom i {
+        padding: 8px 16px;
+        font-size: 16px;
+    }
+    .bottom h2 {
+        font-size: 18px;
+        margin-bottom: 5px;
+    }
+    .bottom h4 {
+        font-size: 12px;
+    }
+}

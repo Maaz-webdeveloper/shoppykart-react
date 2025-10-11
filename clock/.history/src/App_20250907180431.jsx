@@ -1,0 +1,23 @@
+import React from 'react'
+import 'bootstrap/dist/css/bootstrap.min.css'
+import ClockHeading from './Components/ClockHeading'
+import Clockslogan from './Components/Clockslogan'
+import CurrentTime from './Components/CurrentTime'
+
+function App() {
+  // let fooditems = ["Dal", "Roti", "Chawal", "Vegetable", "Fruit"];
+  let fooditems =[];
+
+  return (
+    <center>
+      <ClockHeading/>
+      <Clockslogan/>
+      <CurrentTime/><br />
+      <h1>Healthy Foods</h1>
+      {fooditems.length === 0 ? <p>No food items available.</p> : null}
+   <
+    </center>
+  )
+}
+
+export default App
